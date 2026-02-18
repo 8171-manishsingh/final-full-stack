@@ -1,0 +1,15 @@
+<div class="task-item">
+    <div class="task-header">
+        <h3><%= task.title %></h3>
+        <span class="task-category">
+            <%= task.category ? task.category.name : 'Uncategorized' %>
+        </span>
+    </div>
+    <p class="task-description"><%= task.description %></p>
+    <div class="task-footer">
+        <span class="task-owner">Owner: <%= task.owner ? task.owner.username : 'Unknown' %></span>
+        <div class="task-actions">
+            <a href="/tasks/delete/<%= task._id %>" class="btn-delete" onclick="return confirm('Are you sure you want to delete this task?')">Delete</a>
+        </div>
+    </div>
+</div>
